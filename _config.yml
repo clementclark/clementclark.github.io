@@ -1,24 +1,53 @@
 title: Clement Amisi Fataki
-description: PhD Applicant in Computer Science — AI for Cybersecurity | Symbolic & Hybrid AI | Secure Next-Generation Networks
+description: >-
+  Clement Amisi Fataki, researcher in trustworthy AI for network security:
+  explainable intrusion detection and attack detection in 5G/6G and cloud-native
+  networks. University of Kinshasa and CICRA, DR Congo. PhD applicant.
 url: "https://clementclark.github.io"
+baseurl: ""
+lang: en
 markdown: kramdown
-theme: null
+kramdown:
+  input: GFM
+  auto_ids: true
+permalink: pretty
 plugins: []
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, DEPLOY.md]
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
 
 author:
   name: Clement Amisi Fataki
-  role: "PhD Applicant – Computer Science"
-  tagline: "AI for Cybersecurity | Symbolic & Hybrid AI | Secure Next-Generation Networks"
-  affiliation: "University of Kinshasa"
+  role: "Researcher & Lead Teaching Assistant · PhD applicant"
+  headline: "Trustworthy AI for network security"
+  photo: /assets/img/photo.jpg
   location: "Kinshasa, DR Congo"
-  email1: "clement.amisi@unikin.ac.cd"
-  email2: "clement.fataki@gmail.com"
-  phone: "+243 814 444 826"
+  email: "clement.amisi@unikin.ac.cd"
+  email_alt: "clement.fataki@gmail.com"
+  affiliations:
+    - name: "University of Kinshasa"
+      detail: "Dept. of Mathematics, Statistics and Computer Science"
+      url: "https://www.unikin.ac.cd"
+    - name: "CICRA"
+      detail: "Congolese Institute for Cybersecurity Research and Advisory"
+      url: ""
 
+# Links shown under your name. Leave a value empty ("") to hide it.
 social:
-  linkedin: "https://www.linkedin.com/in/clement-amisi-%E5%85%8B%E9%87%8C%E9%A9%AC-69129136/"    
   github: "https://github.com/clementclark"
-  scholar: "https://scholar.google.com"
+  scholar: ""        # e.g. https://scholar.google.com/citations?user=XXXXXXX
+  orcid: ""          # e.g. https://orcid.org/0000-0000-0000-0000
   researchgate: "https://www.researchgate.net/profile/Clement-Amisi-Fataki"
+  linkedin: "https://www.linkedin.com/in/clement-amisi-%E5%85%8B%E9%87%8C%E9%A9%AC-69129136/"
 
+cv_pdf: /assets/CV.pdf
 
+nav:
+  - { title: "Home", url: "/" }
+  - { title: "Research", url: "/research/" }
+  - { title: "Publications", url: "/publications/" }
+  - { title: "Projects", url: "/projects/" }
+  - { title: "Teaching", url: "/teaching/" }
+  - { title: "CV", url: "/vitae/" }

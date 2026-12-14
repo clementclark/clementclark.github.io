@@ -1,0 +1,70 @@
+---
+title: Home
+description: >-
+  Clement Amisi Fataki is a researcher in trustworthy AI for network security at the University of
+  Kinshasa and CICRA. He studies whether intrusion detectors and their SHAP/LIME explanations can be trusted.
+---
+{%- assign a = site.author -%}
+<section class="hero">
+  <img class="portrait" src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name }}" width="200" height="200">
+  <div>
+    <h1>{{ a.name }}</h1>
+    <p class="role">{{ a.headline }} · PhD applicant</p>
+    <ul class="affil">
+      {%- for af in a.affiliations %}
+      <li>{% if af.url != "" %}<a href="{{ af.url }}">{{ af.name }}</a>{% else %}{{ af.name }}{% endif %}, {{ af.detail }}</li>
+      {%- endfor %}
+      <li>{{ a.location }}</li>
+    </ul>
+    <ul class="links">
+      <li><a class="primary" href="mailto:{{ a.email }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v11H3z M3 7l9 6.5L21 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Email</a></li>
+      <li><a href="{{ site.cv_pdf | relative_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>CV (PDF)</a></li>
+      {%- if site.social.github != "" %}
+      <li><a href="{{ site.social.github }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+      {%- endif %}
+      {%- if site.social.scholar != "" %}<li><a href="{{ site.social.scholar }}">Google Scholar</a></li>{% endif %}
+      {%- if site.social.orcid != "" %}<li><a href="{{ site.social.orcid }}">ORCID</a></li>{% endif %}
+      {%- if site.social.researchgate != "" %}<li><a href="{{ site.social.researchgate }}">ResearchGate</a></li>{% endif %}
+      {%- if site.social.linkedin != "" %}<li><a href="{{ site.social.linkedin }}">LinkedIn</a></li>{% endif %}
+    </ul>
+  </div>
+</section>
+
+<section class="about">
+  <p>I am a computer scientist working on <strong>network security and AI-based attack detection</strong>. I am a
+  Researcher and Lead Teaching Assistant at the <strong>University of Kinshasa</strong>, where I have taught networks, cryptography and
+  cybersecurity for over a decade, and a co-founder of <strong>CICRA</strong>, the Congolese Institute for Cybersecurity
+  Research and Advisory.</p>
+  <p>My current research asks when machine learning can be trusted to defend networks. With Pierre Kasengedia
+  Motumbe, I audited <strong>SHAP and LIME explanations for network intrusion detection</strong> for stability,
+  faithfulness and manipulability, and showed that they can be unstable and can be steered by a dishonest model or
+  by an attacker's own traffic. My graduate research at Beijing Jiaotong University was on privacy-preserving
+  authentication for vehicular fog (IoT/edge) networks, and for six years I have secured large-scale, API-driven
+  payment platforms at Vodacom, including anomaly detection and monitoring.</p>
+  <p class="callout">I am looking for a <strong>PhD position</strong> in cybersecurity, IoT/network security and
+  trustworthy AI. If you have an open position, I would be glad to hear from you at
+  <a href="mailto:{{ a.email }}">{{ a.email }}</a>.</p>
+</section>
+
+<h2>News</h2>
+<ul class="news">
+  {%- for n in site.data.news limit: 6 %}
+  <li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %Y" }}</time><p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></li>
+  {%- endfor %}
+</ul>
+
+<h2>Selected publication</h2>
+{%- assign sel = site.data.publications | where: "selected", true %}
+{%- for p in sel %}
+  {% include pub.html pub=p tldr=true suffix="-home" %}
+{%- endfor %}
+<p><a class="section-link" href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+
+<h2>Research interests</h2>
+<ul class="tags">
+  <li>AI-driven IoT and network security</li>
+  <li>Network traffic analysis and intrusion detection</li>
+  <li>Explainable and neuro-symbolic AI for security</li>
+  <li>Security of 5G/6G, NFV and cloud-native networks</li>
+  <li>Applied cryptography and authentication for edge/fog systems</li>
+</ul>

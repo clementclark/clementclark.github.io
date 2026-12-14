@@ -1,0 +1,36 @@
+{%- assign p = include.pub -%}
+<article class="pub" id="{{ p.id }}">
+  <div class="pub-year">{{ p.year }}</div>
+  <div class="pub-body">
+    <h3 class="pub-title">
+      {%- if p.page and include.link_title != false -%}<a href="{{ p.page | relative_url }}">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}
+    </h3>
+    <p class="pub-authors">
+      {%- for a in p.authors -%}
+        {%- if a == site.author.name -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}
+        {%- unless forloop.last -%}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    <p class="pub-venue">
+      <em>{{ p.venue }}</em>{% if p.venue_note %}, {{ p.venue_note }}{% endif %}
+      {%- if p.status == "under_review" %} <span class="badge">Under review</span>{% endif %}
+      {%- if p.status == "preprint" %} <span class="badge">Preprint</span>{% endif %}
+    </p>
+    {%- if include.tldr and p.tldr %}<p class="pub-tldr">{{ p.tldr }}</p>{% endif %}
+    <div class="pub-links">
+      {%- if p.links.pdf and p.links.pdf != "" %}<a class="chip" href="{{ p.links.pdf }}">PDF</a>{% endif %}
+      {%- if p.links.arxiv and p.links.arxiv != "" %}<a class="chip" href="{{ p.links.arxiv }}">arXiv</a>{% elsif p.status == "under_review" %}<span class="chip chip-muted" title="Preprint coming soon">arXiv (soon)</span>{% endif %}
+      {%- if p.links.doi and p.links.doi != "" %}<a class="chip" href="https://doi.org/{{ p.links.doi }}">DOI</a>{% endif %}
+      {%- if p.links.code and p.links.code != "" %}<a class="chip" href="{{ p.links.code }}">Code</a>{% endif %}
+      {%- if p.bibtex %}
+      <details class="bib">
+        <summary class="chip">BibTeX</summary>
+        <div class="bib-box">
+          <button type="button" class="copy" data-copy="bib-{{ p.id }}{{ include.suffix }}">Copy</button>
+          <pre id="bib-{{ p.id }}{{ include.suffix }}">{{ p.bibtex | strip | escape }}</pre>
+        </div>
+      </details>
+      {%- endif %}
+    </div>
+  </div>
+</article>

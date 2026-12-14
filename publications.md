@@ -1,23 +1,31 @@
 ---
-layout: default
 title: Publications
-h1: Publications
-subtitle: Academic publications and manuscripts
+subtitle: Papers, manuscripts, theses and talks
+description: Publications of Clement Amisi Fataki on explainable AI and network intrusion detection, with BibTeX, PDF and code links.
 ---
 
-## Peer-Reviewed Publications
-None yet (early-stage PhD applicant).
+{%- assign pubs = site.data.publications %}
+{%- assign papers = pubs | where_exp: "p", "p.status == 'under_review' or p.status == 'preprint' or p.status == 'published'" %}
+{%- assign prep = pubs | where: "status", "in_prep" %}
+{%- assign theses = pubs | where: "status", "thesis" %}
+{%- assign talks = pubs | where: "status", "talk" %}
+
+## Journal articles and preprints
+
+{% for p in papers %}{% include pub.html pub=p tldr=true %}{% endfor %}
+
+## In preparation
+
+{% for p in prep %}{% include pub.html pub=p %}{% endfor %}
 
 ## Theses
 
-- **Privacy-Preserving Authentication for Accessing Vehicular Fog Services**  
-  Master’s Thesis, Beijing Jiaotong University, China.
+{% for p in theses %}{% include pub.html pub=p %}{% endfor %}
 
-## Manuscripts in Preparation
+## Talks
 
-- AI-Based Attack Detection for Cloud-Native 5G/6G Networks  
-- Symbolic and Neuro-Symbolic Reasoning for Intrusion Detection Systems
+{% for p in talks %}{% include pub.html pub=p %}{% endfor %}
 
-## BibTeX (coming soon)
-
-BibTeX entries will be made available for reproducibility and citation.
+{% if site.social.scholar != "" %}
+<p class="muted small">See also my <a href="{{ site.social.scholar }}">Google Scholar profile</a>.</p>
+{% endif %}

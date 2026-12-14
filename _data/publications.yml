@@ -1,0 +1,69 @@
+# One entry per paper, newest first. Shown on /publications/ and (if selected: true) on the home page.
+# status: under_review | preprint | published | in_prep | thesis | talk
+# Empty links ("") are hidden automatically. Add the arXiv link as soon as you get it.
+
+- id: fataki2026reliable
+  title: "How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability"
+  authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
+  venue: "Computers & Security"
+  venue_note: "submitted December 2026"
+  year: 2026
+  status: under_review
+  selected: true
+  page: /publications/shap-lime-nids-reliability/
+  links:
+    arxiv: ""      # e.g. https://arxiv.org/abs/2612.xxxxx
+    pdf: ""        # e.g. https://arxiv.org/pdf/2612.xxxxx
+    code: "https://github.com/clementclark/xai-ids-reliability"
+    doi: ""
+  tldr: >-
+    A reliability audit of SHAP and LIME for flow-based intrusion detection on three
+    benchmarks: LIME's top-5 features change between seeds on 87–100% of alerts, and a
+    dishonest detector or an attacker's own traffic can make the explanation point elsewhere.
+  bibtex: |
+    @misc{fataki2026reliable,
+      title  = {How Reliable Are {SHAP} and {LIME} Explanations for Network Intrusion
+                Detection? Stability, Faithfulness and Manipulability},
+      author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
+      year   = {2026},
+      note   = {Submitted to Computers \& Security},
+      url    = {https://github.com/clementclark/xai-ids-reliability}
+    }
+
+- id: fataki2019thesis
+  title: "Privacy-Preserving Authentication for Accessing Vehicular Fog Services"
+  authors: ["Clement Amisi Fataki"]
+  venue: "M.Eng. thesis, Beijing Jiaotong University"
+  venue_note: "supervised by Prof. Xiaolin Chang"
+  year: 2019
+  status: thesis
+  selected: false
+  links: {}
+
+- id: fataki-inprep-5g
+  title: "AI-Based Attack Detection for Cloud-Native 5G/6G Networks"
+  authors: ["Clement Amisi Fataki"]
+  venue: "Manuscript in preparation"
+  year: ""
+  status: in_prep
+  selected: false
+  links: {}
+
+- id: fataki-inprep-ns
+  title: "Symbolic and Neuro-Symbolic Reasoning for Intrusion Detection Systems"
+  authors: ["Clement Amisi Fataki"]
+  venue: "Manuscript in preparation"
+  year: ""
+  status: in_prep
+  selected: false
+  links: {}
+
+- id: fataki2021talk
+  title: "Privacy-Preserving Authentication for Accessing Vehicular Fog Services"
+  authors: ["Clement Amisi Fataki"]
+  venue: "Computer Security Day, University of Kinshasa"
+  venue_note: "19 May 2021"
+  year: 2021
+  status: talk
+  selected: false
+  links: {}

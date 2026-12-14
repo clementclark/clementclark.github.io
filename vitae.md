@@ -1,49 +1,80 @@
 ---
-layout: default
-title: Vitae
-h1: Vitae
-subtitle: Education, academic/industry experience, and skills
+title: CV
+h1: Curriculum vitae
+subtitle: Education, research, teaching and industry experience
+description: Curriculum vitae of Clement Amisi Fataki, researcher in cybersecurity and trustworthy AI (University of Kinshasa, CICRA).
 ---
+
+<p><a class="chip" href="{{ site.cv_pdf | relative_url }}">Download the full CV (PDF)</a></p>
 
 ## Education
 
-- **M.Eng. in Computer Technology (2019)** — Beijing Jiaotong University, China  
-  Thesis: *Privacy-Preserving Authentication for Accessing Vehicular Fog Services*  
-  Supervisor: Prof. Dr. Xiaolin Chang  
+<div class="entry"><div class="when">2017–2019</div><div class="what">
+<p><strong>M.Eng. in Computer Technology</strong> (English-taught), Beijing Jiaotong University, China</p>
+<p class="muted">Thesis: <em>Privacy-Preserving Authentication for Accessing Vehicular Fog Services</em>. Supervisor: Prof. Xiaolin Chang. Fully funded Chinese Government Scholarship.</p>
+</div></div>
+<div class="entry"><div class="when">2012</div><div class="what">
+<p><strong>B.Sc. in Computer Science</strong>, University of Kinshasa, DR Congo</p>
+<p class="muted">Thesis: <em>Connectivity and Security of Wireless Networks</em></p>
+</div></div>
 
-- **B.Sc. in Computer Science (2012)** — University of Kinshasa, DR Congo  
-  Thesis: *Connectivity and Security of Wireless Networks*  
+## Research and academic positions
 
-## Academic Experience
+<div class="entry"><div class="when">2026</div><div class="what">
+<p><strong>Reliability of explainable AI for intrusion detection</strong>, University of Kinshasa and CICRA</p>
+<p class="muted">Audit of SHAP and LIME on three NIDS benchmarks and three detectors (with Pierre Kasengedia Motumbe); open-source code. Submitted to <em>Computers &amp; Security</em>.</p>
+</div></div>
+<div class="entry"><div class="when">2019–present</div><div class="what">
+<p><strong>Co-founder and researcher</strong>, CICRA (Congolese Institute for Cybersecurity Research and Advisory)</p>
+<p class="muted">Training and research on cyber risk governance; interdisciplinary work across AI, security and digital resilience.</p>
+</div></div>
+<div class="entry"><div class="when">2013–present</div><div class="what">
+<p><strong>Researcher &amp; Lead Teaching Assistant</strong> (academic grade: Assistant), Dept. of Mathematics, Statistics and Computer Science, University of Kinshasa</p>
+<p class="muted">Network architecture, operating systems, computer architecture, applied cryptography, network security, cybersecurity. Supervision of undergraduate projects and theses. <a href="{{ '/teaching/' | relative_url }}">Details</a></p>
+</div></div>
+<div class="entry"><div class="when">2017–2019</div><div class="what">
+<p><strong>Graduate researcher, network security</strong>, Beijing Jiaotong University</p>
+<p class="muted">Security and privacy for intelligent transportation and vehicular fog networks; privacy-preserving authentication for resource-constrained edge services; attack surfaces in distributed and virtualised networks; trust management and anomaly detection in network traffic.</p>
+</div></div>
 
-- **Senior Teaching Assistant, University of Kinshasa (2013–Present)**  
-  Teaching and lab supervision; course development (network architecture, operating systems, computer architecture, applied cryptography, cybersecurity, network security); supervision of undergraduate projects and theses. 
+## Publications and talks
 
-- **Teaching Assistant, Protestant University in the Congo (2021–2022)**  
-- **Teaching Assistant, Institute of Applied Engineering and Technology (2020–202?)**  
-- **Instructor, Ascitech – Academy of Science & Technology (2020–2021)** 
+<ul>
+<li>C. A. Fataki and P. Kasengedia Motumbe. <em>How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability.</em> Submitted to <em>Computers &amp; Security</em>, 2026. <a href="https://github.com/clementclark/xai-ids-reliability">Code</a></li>
+<li><em>Privacy-Preserving Authentication for Accessing Vehicular Fog Services.</em> Talk, Computer Security Day, University of Kinshasa, 19 May 2021.</li>
+<li><em>Privacy-Preserving Authentication for Accessing Vehicular Fog Services.</em> Master's thesis, Beijing Jiaotong University, 2019.</li>
+<li>In preparation: <em>AI-Based Attack Detection for Cloud-Native 5G/6G Networks</em>; <em>Symbolic and Neuro-Symbolic Reasoning for Intrusion Detection Systems</em>.</li>
+</ul>
 
-## Industry Experience
+## Industry experience
 
-- **Senior DevOps Engineer – Secure Payment Systems, Vodacom/Vodafone (DRC, 2020–Present)**  
-  Designed and secured large-scale distributed FinTech platforms; anomaly detection & monitoring; risk mitigation; security-by-design for cloud/API-driven systems.  
+<div class="entry"><div class="when">2020–present</div><div class="what">
+<p><strong>Senior DevOps Engineer, secure payment systems</strong>, Vodacom / Vodafone, DR Congo</p>
+<p class="muted">Designed and secured large-scale distributed FinTech platforms; anomaly detection, system monitoring and risk mitigation; security-by-design for cloud, microservice and API-driven systems; real-world attack scenarios under operational constraints.</p>
+</div></div>
+<div class="entry"><div class="when">2018–2019</div><div class="what">
+<p><strong>Big Data and Cloud Engineer</strong>, Astek China</p>
+<p class="muted">Software implementation architectures, cross-subsystem modules and core algorithms; work with cross-functional teams and in open-source and standards forums.</p>
+</div></div>
 
-- **Big Data & Cloud Engineer, Astek China (2018–2019)** 
+## Skills
 
-## Technical Skills
-
-- Programming: Python, Java, C/C++, MATLAB  
-- AI & Security: ML, Anomaly Detection, Cryptography}  
-- Systems: Linux, Cloud, Microservices  
-- Databases: Oracle, PostgreSQL, MongoDB 
-- Simulation tools: NS-3, Cisco Packet Tracer  
+<dl class="kv">
+  <dt>Programming</dt><dd>Python, C/C++, Java, MATLAB</dd>
+  <dt>AI and security</dt><dd>Machine learning, anomaly and intrusion detection, explainable AI (SHAP, LIME), cryptography and authentication protocols</dd>
+  <dt>Networks and systems</dt><dd>Linux, cloud and microservices, network traffic analysis, NS-3, Cisco Packet Tracer</dd>
+  <dt>Databases</dt><dd>PostgreSQL, Oracle, MongoDB</dd>
+</dl>
 
 ## Languages
 
-French (Fluent), English (Fluent), Chinese (Intermediate) 
+English (fluent; English-taught master's degree) · French (fluent) · Chinese (intermediate)
 
-## Download
+## Teaching
 
-[Download my CV (PDF)](assets/CV.pdf)
+Researcher &amp; Lead Teaching Assistant, University of Kinshasa (2013–present): about 850 bachelor's and 250 master's
+students in networks, systems, cryptography and cybersecurity. [Courses and other institutions](/teaching/)
 
+## References
 
+Available on request.
