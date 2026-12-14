@@ -5,7 +5,10 @@ description: Publications of Clement Amisi Fataki on explainable AI and network 
 ---
 
 {%- assign pubs = site.data.publications %}
-{%- assign papers = pubs | where_exp: "p", "p.status == 'under_review' or p.status == 'preprint' or p.status == 'published'" %}
+{%- assign papers_pub = pubs | where: "status", "published" %}
+{%- assign papers_pre = pubs | where: "status", "preprint" %}
+{%- assign papers_rev = pubs | where: "status", "under_review" %}
+{%- assign papers = papers_rev | concat: papers_pre | concat: papers_pub %}
 {%- assign prep = pubs | where: "status", "in_prep" %}
 {%- assign theses = pubs | where: "status", "thesis" %}
 {%- assign talks = pubs | where: "status", "talk" %}
