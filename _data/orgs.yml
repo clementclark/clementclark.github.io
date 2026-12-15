@@ -7,6 +7,6 @@ cicra:   { name: "CICRA", url: "", logo: "", mono: "CI" }
 astek:   { name: "Astek China", url: "https://astek.net/", logo: "astek.jpg", mono: "AS" }
 ias:     { name: "Institute of Applied Sciences (ISTA)", url: "https://www.ista-kin.org/ista-kin/ista/inde.php", logo: "ista.jpg", mono: "IAS" }
 ascitech: { name: "Ascitech", url: "https://www.ascitech.cd/", logo: "ascitech.jpg", mono: "AT" }
-upc:     { name: "Université Protestante au Congo", url: "https://upc.ac.cd/facultes", logo: "", mono: "UPC" }
+upc:     { name: "Université Protestante au Congo", url: "https://upc.ac.cd/facultes", logo: "upc.jpg", mono: "UPC" }
 sfd:     { name: "Science For Development", url: "", logo: "", mono: "SFD" }
 earlier: { name: "", url: "", logo: "", mono: "…" }
