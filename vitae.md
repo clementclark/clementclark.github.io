@@ -52,15 +52,15 @@ teaching in networks, cryptography and cybersecurity, and hands-on experience wi
 <p class="muted">Networks, operating systems, cryptography, cloud computing and cybersecurity for about 850 bachelor's and 250 master's students; supervision of projects and theses. <a href="{{ '/teaching/' | relative_url }}">Courses</a></p>
 </div></div></div>
 <div class="entry"><div class="when">Dec 2019 – Dec 2021</div><div class="what has-logo">{% include org-logo.html org="ias" %}<div>
-<p><strong>Course Instructor, Computer Engineering</strong>, Institute of Applied Sciences, DR Congo</p>
+<p><strong>Course Instructor, Computer Engineering</strong>, {% include org-name.html org="ias" label="Institute of Applied Sciences (ISTA)" %}, DR Congo</p>
 <p class="muted">Computer Security and Cryptography, Real-Time Systems, Advanced Network Architecture (under Prof. Pierre Kasengedia Motumbe)</p>
 </div></div></div>
 <div class="entry"><div class="when">2020–2021</div><div class="what has-logo">{% include org-logo.html org="ascitech" %}<div>
-<p><strong>Visiting Lecturer in Computer Science</strong>, Ascitech, Academy of Science and Technology, Kinshasa</p>
+<p><strong>Visiting Lecturer in Computer Science</strong>, {% include org-name.html org="ascitech" %}, Academy of Science and Technology, Kinshasa</p>
 <p class="muted">Operating Systems and Network Security, with lab sections</p>
 </div></div></div>
 <div class="entry"><div class="when">Nov 2019 – Jul 2020</div><div class="what has-logo">{% include org-logo.html org="upc" %}<div>
-<p><strong>Course Instructor in Computer Science</strong>, Université Protestante au Congo (UPC), Kinshasa</p>
+<p><strong>Course Instructor in Computer Science</strong>, {% include org-name.html org="upc" label="Université Protestante au Congo (UPC)" %}, Kinshasa</p>
 <p class="muted">Computer Architecture and Operating Systems, with lab sections; supervision of undergraduate theses</p>
 </div></div></div>
 <div class="entry"><div class="when">2019–2021</div><div class="what has-logo">{% include org-logo.html org="sfd" %}<div>
@@ -79,7 +79,7 @@ teaching in networks, cryptography and cybersecurity, and hands-on experience wi
 <p class="muted">Ran the M-Pesa core and channel platforms of a national-scale mobile-money system; integrated 500+ third-party payment APIs (P2P, B2B, W2B, ATM, Pay TV) and designed partner APIs (BSS, EVO, WATU); led solution design, testing (UAT/FAT) and go-live for new payment services, including M-Pesa Visa cards and merchant payments.</p>
 </div></div></div>
 <div class="entry"><div class="when">Jan 2018 – Jul 2019</div><div class="what has-logo">{% include org-logo.html org="astek" %}<div>
-<p><strong>Big Data and Cloud Platform Development Engineer</strong>, Astek China, Beijing</p>
+<p><strong>Big Data and Cloud Platform Development Engineer</strong>, {% include org-name.html org="astek" %}, Beijing</p>
 <p class="muted">Requirements analysis and implementation architecture for big data and cloud platforms; cross-subsystem modules and core algorithms; presented solutions at open-source and standards meetings.</p>
 </div></div></div>
 <div class="entry"><div class="when">2009–2016</div><div class="what has-logo">{% include org-logo.html org="earlier" %}<div>
