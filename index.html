@@ -12,7 +12,7 @@ description: >-
     <p class="role">{{ a.headline }} · PhD applicant</p>
     <ul class="affil">
       {%- for af in a.affiliations %}
-      <li>{% if af.url != "" %}<a href="{{ af.url }}">{{ af.name }}</a>{% else %}{{ af.name }}{% endif %}, {{ af.detail }}</li>
+      <li>{% if af.logo %}<img src="{{ '/assets/img/orgs/' | append: af.logo | relative_url }}" alt="" width="20" height="20">{% endif %}<span>{% if af.url != "" %}<a href="{{ af.url }}">{{ af.name }}</a>{% else %}{{ af.name }}{% endif %}, {{ af.detail }}</span></li>
       {%- endfor %}
       <li>{{ a.location }}</li>
     </ul>
@@ -40,18 +40,11 @@ description: >-
   faithfulness and manipulability, and showed that they can be unstable and can be steered by a dishonest model or
   by an attacker's own traffic. My graduate research at Beijing Jiaotong University was on privacy-preserving
   authentication for vehicular fog (IoT/edge) networks, and in industry I have worked on large, regulated payment
-  systems: the M-Pesa platforms at Vodacom (2020–2026) and, since 2026, digital banking at Equity BCDC.</p>
+  systems: the M-Pesa platforms at Vodacom (2020–2026) and, since 2026, digital banking at Equity BCDC Bank.</p>
   <p class="callout">I am looking for a <strong>PhD position</strong> in cybersecurity, IoT/network security and
   trustworthy AI. If you have an open position, I would be glad to hear from you at
   <a href="mailto:{{ a.email }}">{{ a.email }}</a>.</p>
 </section>
-
-<h2>News</h2>
-<ul class="news">
-  {%- for n in site.data.news limit: 6 %}
-  <li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %Y" }}</time><p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></li>
-  {%- endfor %}
-</ul>
 
 <h2>Selected publication</h2>
 {%- assign sel = site.data.publications | where: "selected", true %}
@@ -59,6 +52,13 @@ description: >-
   {% include pub.html pub=p tldr=true suffix="-home" %}
 {%- endfor %}
 <p><a class="section-link" href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+
+<h2>News</h2>
+<ul class="news">
+  {%- for n in site.data.news limit: 6 %}
+  <li><time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %Y" }}</time><p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></li>
+  {%- endfor %}
+</ul>
 
 <h2>Research interests</h2>
 <ul class="tags">

@@ -1,0 +1,8 @@
+{%- assign o = site.data.orgs[include.org] -%}
+{%- if o.logo != "" -%}
+  {%- if o.url != "" %}<a class="org-logo" href="{{ o.url }}" title="{{ o.name }}" tabindex="-1" aria-hidden="true">{% else %}<span class="org-logo" aria-hidden="true">{% endif -%}
+  <img src="{{ '/assets/img/orgs/' | append: o.logo | relative_url }}" alt="" width="40" height="40">
+  {%- if o.url != "" %}</a>{% else %}</span>{% endif -%}
+{%- else -%}
+  <span class="org-logo org-mono" aria-hidden="true">{{ o.mono }}</span>
+{%- endif -%}

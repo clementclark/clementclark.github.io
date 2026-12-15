@@ -1,0 +1,2 @@
+{%- assign o = site.data.orgs[include.org] -%}
+{%- if o.url != "" -%}<a class="org-link" href="{{ o.url }}">{{ include.label | default: o.name }}</a>{%- else -%}{{ include.label | default: o.name }}{%- endif -%}

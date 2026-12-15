@@ -81,9 +81,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-      <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span></label>
-      <nav class="site-nav" aria-label="Main">
+      <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         {%- for item in site.nav %}
         {%- assign active = false %}
         {%- if item.url == "/" and page.url == "/" %}{% assign active = true %}{% endif %}
@@ -110,8 +109,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© {{ "now" | date: "%Y" }} {{ site.author.name }}</span>
-      <span>{{ site.author.location }} · <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></span>
+      <div>
+        <strong>{{ site.author.name }}</strong><br>
+        <span>{{ site.author.role }}</span><br>
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      </div>
+      <div class="footer-links">
+        <a href="{{ site.cv_pdf | relative_url }}">CV (PDF)</a>
+        {%- for s in site.social %}{% if s[1] != "" %}
+        <a href="{{ s[1] }}">{% case s[0] %}{% when "github" %}GitHub{% when "scholar" %}Google Scholar{% when "orcid" %}ORCID{% when "researchgate" %}ResearchGate{% when "linkedin" %}LinkedIn{% else %}{{ s[0] }}{% endcase %}</a>
+        {%- endif %}{% endfor %}
+        <span class="updated">Last updated {{ site.time | date: "%B %Y" }}</span>
+      </div>
     </div>
   </footer>
 
@@ -123,6 +132,15 @@
         if (t) return t;
         return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       }
+      var burger = document.querySelector(".nav-burger"), nav = document.getElementById("site-nav");
+      burger.addEventListener("click", function () {
+        var open = nav.classList.toggle("open");
+        burger.setAttribute("aria-expanded", open ? "true" : "false");
+        burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && nav.classList.contains("open")) { nav.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); burger.focus(); }
+      });
       btn.addEventListener("click", function () {
         var next = current() === "dark" ? "light" : "dark";
         root.setAttribute("data-theme", next);

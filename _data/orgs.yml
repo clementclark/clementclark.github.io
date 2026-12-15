@@ -1,0 +1,12 @@
+# Employers and institutions shown on the CV page. logo: file in assets/img/orgs/ (empty = monogram tile).
+unikin:  { name: "University of Kinshasa", url: "https://www.unikin.ac.cd/", logo: "unikin.jpg", mono: "UK" }
+bjtu:    { name: "Beijing Jiaotong University", url: "https://en.bjtu.edu.cn/", logo: "bjtu.jpg", mono: "BJ" }
+equity:  { name: "Equity BCDC Bank", url: "https://equitygroupholdings.com/cd/", logo: "equity.jpg", mono: "EQ" }
+vodacom: { name: "Vodacom DRC", url: "https://www.vodacom.cd/", logo: "vodacom.jpg", mono: "VC" }
+cicra:   { name: "CICRA", url: "", logo: "", mono: "CI" }
+astek:   { name: "Astek China", url: "", logo: "", mono: "AS" }
+ias:     { name: "Institute of Applied Sciences", url: "", logo: "", mono: "IAS" }
+ascitech: { name: "Ascitech", url: "", logo: "", mono: "AT" }
+upc:     { name: "Université Protestante au Congo", url: "", logo: "", mono: "UPC" }
+sfd:     { name: "Science For Development", url: "", logo: "", mono: "SFD" }
+earlier: { name: "", url: "", logo: "", mono: "…" }

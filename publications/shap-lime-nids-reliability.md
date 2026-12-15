@@ -10,6 +10,8 @@ description: >-
 ---
 {%- assign p = site.data.publications | where: "id", page.citation | first -%}
 
+<a class="back" href="{{ '/publications/' | relative_url }}">← All publications</a>
+
 <p class="pub-authors" style="font-size:17px"><strong>Clement Amisi Fataki</strong> and Pierre Kasengedia Motumbe</p>
 <p class="pub-venue" style="font-size:16px">University of Kinshasa and CICRA · Submitted to <em>Computers &amp; Security</em>, December 2026 <span class="badge">Under review</span></p>
 <div class="pub-links" style="margin:14px 0 8px">

@@ -30,7 +30,8 @@ author:
   affiliations:
     - name: "University of Kinshasa"
       detail: "Dept. of Mathematics, Statistics and Computer Science"
-      url: "https://www.unikin.ac.cd"
+      url: "https://www.unikin.ac.cd/"
+      logo: "unikin.jpg"
     - name: "CICRA"
       detail: "Congolese Institute for Cybersecurity Research and Advisory"
       url: ""

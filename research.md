@@ -47,5 +47,5 @@ to fog nodes, with attention to privacy and attack surfaces in distributed, virt
 
 From 2020 to 2026 I was a Mobile Money Specialist and Team Lead at Vodacom DRC, running the M-Pesa platforms of a
 national-scale mobile-money system and integrating more than 500 partner payment APIs. Since April 2026 I have been a
-Business Analyst, Manager at Equity BCDC, working on digital banking transformation.
+Business Analyst, Manager at Equity BCDC Bank, working on digital banking transformation.
 This keeps my research grounded in what defenders actually see.
