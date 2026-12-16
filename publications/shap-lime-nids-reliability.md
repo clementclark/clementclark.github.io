@@ -13,7 +13,7 @@ description: >-
 <a class="back" href="{{ '/publications/' | relative_url }}">← All publications</a>
 
 <p class="pub-authors" style="font-size:17px"><strong>Clement Amisi Fataki</strong> and Pierre Kasengedia Motumbe</p>
-<p class="pub-venue" style="font-size:16px">University of Kinshasa and CICRA · Submitted to <em>Computers &amp; Security</em>, December 2026 <span class="badge">Under review</span></p>
+<p class="pub-venue" style="font-size:16px">University of Kinshasa and CICRA · Submitted to <em>Computers &amp; Security</em>, December 2026 · <a href="https://arxiv.org/abs/2612.24426">arXiv:2612.24426</a> [cs.CR] <span class="badge">Under review</span></p>
 <div class="pub-links" style="margin:14px 0 8px">
   {%- if p.links.pdf != "" %}<a class="chip" href="{{ p.links.pdf }}">PDF</a>{% endif %}
   {%- if p.links.arxiv != "" %}<a class="chip" href="{{ p.links.arxiv }}">arXiv</a>{% else %}<span class="chip chip-muted">arXiv (soon)</span>{% endif %}

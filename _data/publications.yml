@@ -1,19 +1,19 @@
 # One entry per paper, newest first. Shown on /publications/ and (if selected: true) on the home page.
 # status: under_review | preprint | published | in_prep | thesis | talk
-# Empty links ("") are hidden automatically. Add the arXiv link as soon as you get it.
+# Empty links ("") are hidden automatically.
 
 - id: fataki2026reliable
   title: "How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability"
   authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
   venue: "Computers & Security"
-  venue_note: "submitted December 2026"
+  venue_note: "submitted December 2026 · arXiv:2612.24426"
   year: 2026
   status: under_review
   selected: true
   page: /publications/shap-lime-nids-reliability/
   links:
-    arxiv: ""      # e.g. https://arxiv.org/abs/2612.xxxxx
-    pdf: ""        # e.g. https://arxiv.org/pdf/2612.xxxxx
+    arxiv: "https://arxiv.org/abs/2612.24426"
+    pdf: "https://arxiv.org/pdf/2612.24426"
     code: "https://github.com/clementclark/xai-ids-reliability"
     doi: ""
   tldr: >-
@@ -26,8 +26,12 @@
                 Detection? Stability, Faithfulness and Manipulability},
       author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
       year   = {2026},
-      note   = {Submitted to Computers \& Security},
-      url    = {https://github.com/clementclark/xai-ids-reliability}
+      eprint        = {2612.24426},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.CR},
+      doi    = {10.48550/arXiv.2612.24426},
+      url    = {https://arxiv.org/abs/2612.24426},
+      note   = {Submitted to Computers \& Security}
     }
 
 - id: fataki2019thesis

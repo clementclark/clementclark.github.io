@@ -25,7 +25,7 @@ teaching in networks, cryptography and cybersecurity, and hands-on experience wi
 ## Publications and talks
 
 <ul>
-<li>C. A. Fataki and P. Kasengedia Motumbe. <em>How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability.</em> Submitted to <em>Computers &amp; Security</em>, December 2026 (under review). <a href="{{ '/publications/shap-lime-nids-reliability/' | relative_url }}">Paper page</a> · <a href="https://github.com/clementclark/xai-ids-reliability">Code</a></li>
+<li>C. A. Fataki and P. Kasengedia Motumbe. <em>How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability.</em> Submitted to <em>Computers &amp; Security</em>, December 2026 (under review). Preprint: <a href="https://arxiv.org/abs/2612.24426">arXiv:2612.24426</a>. <a href="{{ '/publications/shap-lime-nids-reliability/' | relative_url }}">Paper page</a> · <a href="https://github.com/clementclark/xai-ids-reliability">Code</a></li>
 <li><em>Privacy-Preserving Authentication for Accessing Vehicular Fog Services.</em> Master's thesis, Beijing Jiaotong University, 2019. Talk at Computer Security Day, University of Kinshasa, 19 May 2021.</li>
 <li>In preparation: <em>AI-Based Attack Detection for Cloud-Native 5G/6G Networks</em>; <em>Symbolic and Neuro-Symbolic Reasoning for Intrusion Detection Systems</em>.</li>
 </ul>

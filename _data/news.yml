@@ -1,4 +1,6 @@
 # Newest first. Keep each item to one line. Markdown is allowed.
+- date: 2026-12-15
+  text: "The SHAP/LIME reliability paper is now on arXiv: [arXiv:2612.24426](https://arxiv.org/abs/2612.24426)."
 - date: 2026-12-14
   text: "Submitted **How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection?** (with Pierre Kasengedia Motumbe) to *Computers & Security*. [Paper page](/publications/shap-lime-nids-reliability/)"
 - date: 2026-12-14
