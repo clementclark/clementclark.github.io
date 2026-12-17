@@ -19,7 +19,7 @@ description: Publications of Clement Amisi Fataki on explainable AI and network 
 
 ## In preparation
 
-{% for p in prep %}{% include pub.html pub=p %}{% endfor %}
+{% for p in prep %}{% include pub.html pub=p tldr=true %}{% endfor %}
 
 ## Theses
 

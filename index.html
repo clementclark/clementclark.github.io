@@ -46,7 +46,7 @@ description: >-
   <a href="mailto:{{ a.email }}">{{ a.email }}</a>.</p>
 </section>
 
-<h2>Selected publication</h2>
+<h2>Selected publications</h2>
 {%- assign sel = site.data.publications | where: "selected", true %}
 {%- for p in sel %}
   {% include pub.html pub=p tldr=true suffix="-home" %}
@@ -64,7 +64,9 @@ description: >-
 <ul class="tags">
   <li>AI-driven IoT and network security</li>
   <li>Network traffic analysis and intrusion detection</li>
+  <li>Security of industrial control systems (ICS/OT)</li>
   <li>Explainable and neuro-symbolic AI for security</li>
   <li>Security of 5G/6G, NFV and cloud-native networks</li>
   <li>Applied cryptography and authentication for edge/fog systems</li>
+  <li>Post-quantum cryptography for blockchains</li>
 </ul>

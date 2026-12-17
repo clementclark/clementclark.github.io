@@ -44,6 +44,52 @@
   selected: false
   links: {}
 
+- id: fataki2026pqnode
+  title: "Who Can Still Run a Node? Post-Quantum Transaction Signatures and Full-Node Costs in Bandwidth-Constrained Regions"
+  authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
+  venue: "Submitted for peer review"
+  venue_note: "December 2026"
+  year: 2026
+  status: under_review
+  selected: true
+  links:
+    code: "https://github.com/clementclark/pqchain-bench"
+  tldr: >-
+    Benchmarks 16 classical and post-quantum signature schemes and models what they cost Bitcoin-like and
+    Ethereum-like full nodes on slow, metered connections in the DR Congo: at today's Bitcoin rate a
+    Falcon-512 node would move about 107 GB a month instead of 12 GB.
+  bibtex: |
+    @misc{fataki2026pqnode,
+      title  = {Who Can Still Run a Node? Post-Quantum Transaction Signatures and
+                Full-Node Costs in Bandwidth-Constrained Regions},
+      author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
+      year   = {2026},
+      note   = {Under review},
+      url    = {https://github.com/clementclark/pqchain-bench}
+    }
+
+- id: fataki2026icspoison
+  title: "Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors for Industrial Control Systems"
+  authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
+  venue: "Submitted for peer review"
+  venue_note: "December 2026"
+  year: 2026
+  status: under_review
+  selected: true
+  links: {}
+  tldr: >-
+    Studies how an adaptive attacker can poison the training data of anomaly detectors for industrial
+    control systems while keeping the poisoned data consistent with the plant's physics, and releases a
+    benchmark for evaluating this threat.
+  bibtex: |
+    @misc{fataki2026icspoison,
+      title  = {Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors
+                for Industrial Control Systems},
+      author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
+      year   = {2026},
+      note   = {Under review}
+    }
+
 - id: fataki-inprep-5g
   title: "AI-Based Attack Detection for Cloud-Native 5G/6G Networks"
   authors: ["Clement Amisi Fataki"]

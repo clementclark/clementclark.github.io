@@ -19,7 +19,7 @@
     {%- if include.tldr and p.tldr %}<p class="pub-tldr">{{ p.tldr }}</p>{% endif %}
     <div class="pub-links">
       {%- if p.links.pdf and p.links.pdf != "" %}<a class="chip" href="{{ p.links.pdf }}">PDF</a>{% endif %}
-      {%- if p.links.arxiv and p.links.arxiv != "" %}<a class="chip" href="{{ p.links.arxiv }}">arXiv</a>{% elsif p.status == "under_review" %}<span class="chip chip-muted" title="Preprint coming soon">arXiv (soon)</span>{% endif %}
+      {%- if p.links.arxiv and p.links.arxiv != "" %}<a class="chip" href="{{ p.links.arxiv }}">arXiv</a>{% endif %}
       {%- if p.links.doi and p.links.doi != "" %}<a class="chip" href="https://doi.org/{{ p.links.doi }}">DOI</a>{% endif %}
       {%- if p.links.code and p.links.code != "" %}<a class="chip" href="{{ p.links.code }}">Code</a>{% endif %}
       {%- if p.bibtex %}

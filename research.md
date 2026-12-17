@@ -26,6 +26,22 @@ an *explanation* next to each alert. My research asks a simple question with pra
   <a href="https://github.com/clementclark/xai-ids-reliability">Code</a></p>
 </div>
 
+## Poisoning anomaly detectors in industrial control systems
+
+Anomaly detectors for industrial control systems learn "normal" behaviour from recorded plant data, so
+whoever can tamper with that data can shape what the detector accepts. With Pierre Kasengedia Motumbe I
+study adaptive poisoning attacks whose injected data stays consistent with the physics of the process, which
+makes them hard to spot by simple sanity checks, and I am building a benchmark to evaluate them. Paper under
+review.
+
+## Post-quantum signatures and blockchain full nodes
+
+Replacing elliptic-curve signatures with post-quantum ones multiplies the bytes every blockchain full node
+must download, store and relay. With Pierre Kasengedia Motumbe I benchmarked 16 classical and post-quantum
+schemes on an ordinary laptop and modelled what each would cost node operators on slow, metered connections
+in the DR Congo. Verification speed is not the obstacle; data volume is, and the best scheme depends on how
+public keys are handled. Paper under review; <a href="https://github.com/clementclark/pqchain-bench">benchmark kit and data</a> released.
+
 ## Directions I want to pursue in a PhD
 
 - **Manipulation-resistant explanations for NIDS.** Explanation methods and audit protocols that an

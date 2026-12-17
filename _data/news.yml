@@ -1,4 +1,8 @@
 # Newest first. Keep each item to one line. Markdown is allowed.
+- date: 2026-12-17
+  text: "Submitted **Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors for Industrial Control Systems** (with Pierre Kasengedia Motumbe) for peer review."
+- date: 2026-12-17
+  text: "Released [pqchain-bench](https://github.com/clementclark/pqchain-bench), an open benchmark of post-quantum signatures and the cost of running a blockchain full node on bandwidth-constrained networks (paper under review, with Pierre Kasengedia Motumbe)."
 - date: 2026-12-15
   text: "The SHAP/LIME reliability paper is now on arXiv: [arXiv:2612.24426](https://arxiv.org/abs/2612.24426)."
 - date: 2026-12-14

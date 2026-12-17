@@ -16,6 +16,22 @@ description: Research software and initiatives by Clement Amisi Fataki, includin
 </div>
 
 <div class="card">
+  <h3><a href="https://github.com/clementclark/pqchain-bench">pqchain-bench</a></h3>
+  <p>Open benchmark of 16 classical and post-quantum signature schemes (ML-DSA, Falcon, SLH-DSA, MAYO, SNOVA,
+  UOV, CROSS, XMSS and hybrids) and a model of what they cost blockchain full nodes: transaction size,
+  throughput, ledger growth, monthly data cost and sync time at DR Congo bandwidths and prices.</p>
+  <p class="meta">Python · liboqs · Docker · paper under review</p>
+</div>
+
+<div class="card">
+  <h3>ics-poisoning-benchmark</h3>
+  <p>Benchmark for adaptive, physics-consistent training-data poisoning of anomaly detectors in industrial
+  control systems (ICS): how an attacker can corrupt what a detector learns while the poisoned data still
+  obeys the plant's physics.</p>
+  <p class="meta">Python · ICS/OT security · adversarial ML · paper under review, code to be released</p>
+</div>
+
+<div class="card">
   <h3><a href="https://github.com/clementclark/ml-basics-for-networks">ml-basics-for-networks</a></h3>
   <p>Machine-learning analysis of 5G radio KPIs (RSRP, SINR, CQI, packet loss) to anticipate handovers
   before link quality degrades.</p>
