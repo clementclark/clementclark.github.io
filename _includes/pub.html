@@ -22,6 +22,7 @@
       {%- if p.links.arxiv and p.links.arxiv != "" %}<a class="chip" href="{{ p.links.arxiv }}">arXiv</a>{% endif %}
       {%- if p.links.doi and p.links.doi != "" %}<a class="chip" href="https://doi.org/{{ p.links.doi }}">DOI</a>{% endif %}
       {%- if p.links.code and p.links.code != "" %}<a class="chip" href="{{ p.links.code }}">Code</a>{% endif %}
+      {%- if p.links.release and p.links.release != "" %}<a class="chip" href="{{ p.links.release }}">Release v1.0</a>{% endif %}
       {%- if p.bibtex %}
       <details class="bib">
         <summary class="chip">BibTeX</summary>

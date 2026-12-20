@@ -1,6 +1,6 @@
 # Newest first. Keep each item to one line. Markdown is allowed.
-- date: 2026-12-17
-  text: "Submitted **Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors for Industrial Control Systems** (with Pierre Kasengedia Motumbe) for peer review."
+- date: 2026-12-20
+  text: "Released [ics-poisoning-benchmark v1.0](https://github.com/clementclark/ics-poisoning-benchmark/releases/tag/v1.0), the code for **Robust on One Plant, Vulnerable on Another: A Cross-Testbed Benchmark of Training-Data Poisoning in Industrial Control System Anomaly Detection** (with Pierre Kasengedia Motumbe, under review at *Computers & Security*)."
 - date: 2026-12-17
   text: "Released [pqchain-bench](https://github.com/clementclark/pqchain-bench), an open benchmark of post-quantum signatures and the cost of running a blockchain full node on bandwidth-constrained networks (paper under review, with Pierre Kasengedia Motumbe)."
 - date: 2026-12-15

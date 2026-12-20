@@ -28,11 +28,11 @@ an *explanation* next to each alert. My research asks a simple question with pra
 
 ## Poisoning anomaly detectors in industrial control systems
 
-Anomaly detectors for industrial control systems learn "normal" behaviour from recorded plant data, so
-whoever can tamper with that data can shape what the detector accepts. With Pierre Kasengedia Motumbe I
-study adaptive poisoning attacks whose injected data stays consistent with the physics of the process, which
-makes them hard to spot by simple sanity checks, and I am building a benchmark to evaluate them. Paper under
-review.
+Anomaly detectors for industrial control systems learn "normal" behaviour from historian data, so an attacker
+who can append a little data to that history can teach the detector to miss a planned attack. With Pierre
+Kasengedia Motumbe I benchmarked this threat across three testbeds (HAI, SWaT and WADI), seven detectors and
+three low-cost defences, and found that robustness on one plant does not carry over to another. Paper under
+review at *Computers & Security*; <a href="https://github.com/clementclark/ics-poisoning-benchmark">code</a> (<a href="https://github.com/clementclark/ics-poisoning-benchmark/releases/tag/v1.0">v1.0</a>) released.
 
 ## Post-quantum signatures and blockchain full nodes
 

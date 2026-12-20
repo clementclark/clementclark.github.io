@@ -69,25 +69,29 @@
     }
 
 - id: fataki2026icspoison
-  title: "Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors for Industrial Control Systems"
+  title: "Robust on One Plant, Vulnerable on Another: A Cross-Testbed Benchmark of Training-Data Poisoning in Industrial Control System Anomaly Detection"
   authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
-  venue: "Submitted for peer review"
-  venue_note: "December 2026"
+  venue: "Computers & Security"
+  venue_note: "submitted December 2026"
   year: 2026
   status: under_review
   selected: true
-  links: {}
+  links:
+    code: "https://github.com/clementclark/ics-poisoning-benchmark"
+    release: "https://github.com/clementclark/ics-poisoning-benchmark/releases/tag/v1.0"
   tldr: >-
-    Studies how an adaptive attacker can poison the training data of anomaly detectors for industrial
-    control systems while keeping the poisoned data consistent with the plant's physics, and releases a
-    benchmark for evaluating this threat.
+    A cross-testbed benchmark (HAI, SWaT, WADI) of how much an attacker who appends a small share of
+    data to the plant historian can blind ICS anomaly detectors to a planned attack, across seven
+    detectors, four poisoning attacks and three low-cost defences. A detector that resists poisoning on
+    one plant can be vulnerable on another.
   bibtex: |
     @misc{fataki2026icspoison,
-      title  = {Adaptive, Physics-Consistent Training-Data Poisoning of Anomaly Detectors
-                for Industrial Control Systems},
+      title  = {Robust on One Plant, Vulnerable on Another: A Cross-Testbed Benchmark of
+                Training-Data Poisoning in Industrial Control System Anomaly Detection},
       author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
       year   = {2026},
-      note   = {Under review}
+      note   = {Under review at Computers \& Security},
+      url    = {https://github.com/clementclark/ics-poisoning-benchmark}
     }
 
 - id: fataki-inprep-5g

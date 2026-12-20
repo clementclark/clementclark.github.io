@@ -24,11 +24,12 @@ description: Research software and initiatives by Clement Amisi Fataki, includin
 </div>
 
 <div class="card">
-  <h3>ics-poisoning-benchmark</h3>
-  <p>Benchmark for adaptive, physics-consistent training-data poisoning of anomaly detectors in industrial
-  control systems (ICS): how an attacker can corrupt what a detector learns while the poisoned data still
-  obeys the plant's physics.</p>
-  <p class="meta">Python · ICS/OT security · adversarial ML · paper under review, code to be released</p>
+  <h3><a href="https://github.com/clementclark/ics-poisoning-benchmark">ics-poisoning-benchmark</a></h3>
+  <p>Cross-testbed benchmark of training-data poisoning against anomaly detectors for industrial control
+  systems: HAI, SWaT and WADI, seven detectors (PCA to LSTM autoencoders), four attacks including an adaptive
+  one, budgets of 1–10% of training rows and three low-cost defences.</p>
+  <p class="meta">Python · ICS/OT security · adversarial ML ·
+  <a href="https://github.com/clementclark/ics-poisoning-benchmark/releases/tag/v1.0">Release v1.0</a> · paper under review at <em>Computers &amp; Security</em></p>
 </div>
 
 <div class="card">
