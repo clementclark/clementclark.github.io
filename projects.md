@@ -47,3 +47,23 @@ description: Research software and initiatives by Clement Amisi Fataki, includin
 </div>
 
 </div>
+
+## Ongoing research
+
+<div class="cards">
+
+<div class="card">
+  <h3>MeshScribe: Learning Explainable MUD Profiles and Lightweight Anomaly Detection for MeshGuard-Protected Thread Networks <span class="badge">Ongoing</span></h3>
+  <p>An extension of MeshGuard, which enforces IETF Manufacturer Usage Description (MUD) allow-lists in
+  multi-border-router Thread (802.15.4) mesh networks. MeshScribe closes two gaps. First, most constrained
+  devices ship without a MUD file, so MeshScribe learns each device's normal behaviour during a bounded
+  enrollment window and compiles it into a standards-compliant, human-readable MUD profile. A Good–Turing
+  coverage estimate decides when enough traffic has been seen. Second, an allow-list cannot catch abuse inside
+  allowed flows or against Thread's own control protocols, so MeshScribe adds an explainable per-device anomaly
+  detector at the border router, built on flows and Thread mesh metadata, that can trigger quarantine through
+  MeshGuard's SDN path. Every generated rule carries an evidence record.</p>
+  <p class="meta">IoT security · Thread/802.15.4 · IETF MUD · OpenThread simulation, CMU Thread dataset, nRF52840 ·
+  experiments in progress, no results yet</p>
+</div>
+
+</div>
