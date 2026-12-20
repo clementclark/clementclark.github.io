@@ -30,7 +30,7 @@ an *explanation* next to each alert. My research asks a simple question with pra
 
 Anomaly detectors for industrial control systems learn "normal" behaviour from historian data, so an attacker
 who can append a little data to that history can teach the detector to miss a planned attack. With Pierre
-Kasengedia Motumbe I benchmarked this threat across three testbeds (HAI, SWaT and WADI), seven detectors and
+Kasengedia Motumbe and five co-authors I benchmarked this threat across three testbeds (HAI, SWaT and WADI), seven detectors and
 three low-cost defences, and found that robustness on one plant does not carry over to another. Paper under
 review at *Computers & Security*; <a href="https://github.com/clementclark/ics-poisoning-benchmark">code</a> (<a href="https://github.com/clementclark/ics-poisoning-benchmark/releases/tag/v1.0">v1.0</a>) released.
 

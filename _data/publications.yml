@@ -70,7 +70,7 @@
 
 - id: fataki2026icspoison
   title: "Robust on One Plant, Vulnerable on Another: A Cross-Testbed Benchmark of Training-Data Poisoning in Industrial Control System Anomaly Detection"
-  authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe"]
+  authors: ["Clement Amisi Fataki", "Pierre Kasengedia Motumbe", "Jean Marie Tshimula", "Selain K. Kasereka", "René Manassé Galekwa", "Jordan F. Masakuna", "D'Jeff K. Nkashama"]
   venue: "Computers & Security"
   venue_note: "submitted December 2026"
   year: 2026
@@ -88,7 +88,9 @@
     @misc{fataki2026icspoison,
       title  = {Robust on One Plant, Vulnerable on Another: A Cross-Testbed Benchmark of
                 Training-Data Poisoning in Industrial Control System Anomaly Detection},
-      author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre},
+      author = {Fataki, Clement Amisi and Kasengedia Motumbe, Pierre and Tshimula, Jean Marie and
+                Kasereka, Selain K. and Galekwa, Ren{\'e} Manass{\'e} and Masakuna, Jordan F. and
+                Nkashama, D'Jeff K.},
       year   = {2026},
       note   = {Under review at Computers \& Security},
       url    = {https://github.com/clementclark/ics-poisoning-benchmark}
