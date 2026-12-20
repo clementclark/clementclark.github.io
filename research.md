@@ -1,14 +1,17 @@
 ---
 title: Research
-subtitle: Trustworthy machine learning for network defence
-description: Research of Clement Amisi Fataki on the reliability of explainable AI for network intrusion detection, attack detection in 5G/6G networks and secure distributed systems.
+subtitle: Trustworthy AI and security for networks and critical infrastructure
+description: Research of Clement Amisi Fataki on reliable explanations for network intrusion detection, training-data poisoning of industrial control system detectors and post-quantum signatures for blockchains.
 ---
 
-Machine learning now sits inside many network defences, and security analysts are increasingly shown
-an *explanation* next to each alert. My research asks a simple question with practical consequences:
-**can these detectors and their explanations be trusted, including when someone is trying to fool them?**
+Machine learning and cryptography sit inside the defences of networks, industrial plants and payment systems.
+My research asks a simple question with practical consequences: **do these defences still hold when someone
+is trying to fool them, or when the environment is constrained?** I study it from three angles, each with a
+paper under review and open code: whether analysts can trust the explanations of intrusion detectors, whether
+industrial anomaly detectors survive poisoned training data, and what post-quantum security costs blockchain
+users on slow, metered networks.
 
-## Current work: are SHAP and LIME reliable for intrusion detection?
+## Are SHAP and LIME reliable for intrusion detection?
 
 <div class="card">
   <p>With Pierre Kasengedia Motumbe, I audited TreeSHAP, KernelSHAP and LIME on Random Forest, XGBoost and
@@ -44,6 +47,10 @@ public keys are handled. Paper under review; <a href="https://github.com/clement
 
 ## Directions I want to pursue in a PhD
 
+- **Poisoning-robust detection for critical infrastructure.** Training procedures and data checks that keep
+  ICS and network anomaly detectors reliable across plants and when part of their training data is hostile.
+- **Affordable post-quantum security.** Signature and key-handling choices that make the post-quantum
+  migration of blockchains and payment systems workable on low-bandwidth networks.
 - **Manipulation-resistant explanations for NIDS.** Explanation methods and audit protocols that an
   attacker, or a dishonest model provider, cannot easily steer.
 - **Attack detection for 5G/6G and cloud-native networks.** Detectors for NFV and microservice

@@ -93,7 +93,7 @@ teaching in networks, cryptography and cybersecurity, and hands-on experience wi
 
 <dl class="kv">
   <dt>Programming</dt><dd>Python, C/C++, Java, MATLAB</dd>
-  <dt>AI and security</dt><dd>Machine learning, explainable AI (SHAP, LIME), intrusion and anomaly detection, cryptography and authentication protocols</dd>
+  <dt>AI and security</dt><dd>Machine learning, adversarial ML (data poisoning, explanation manipulation), explainable AI (SHAP, LIME), intrusion and anomaly detection, ICS/OT security (HAI, SWaT, WADI), post-quantum signatures (liboqs: ML-DSA, Falcon, SLH-DSA), cryptography and authentication protocols</dd>
   <dt>Systems and data</dt><dd>Linux, cloud and microservices, secure API design and integration, network traffic analysis, NS-3, PostgreSQL, Oracle, MongoDB</dd>
   <dt>Languages</dt><dd>English (fluent; English-taught master's), French (fluent), Chinese (intermediate)</dd>
 </dl>

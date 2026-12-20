@@ -1,8 +1,9 @@
 ---
 title: Home
 description: >-
-  Clement Amisi Fataki is a researcher in trustworthy AI for network security at the University of
-  Kinshasa and CICRA. He studies whether intrusion detectors and their SHAP/LIME explanations can be trusted.
+  Clement Amisi Fataki is a researcher in trustworthy AI and security for networks and critical
+  infrastructure at the University of Kinshasa and CICRA: explainable intrusion detection, ICS data
+  poisoning and post-quantum blockchain security.
 ---
 {%- assign a = site.author -%}
 <section class="hero">
@@ -31,19 +32,29 @@ description: >-
 </section>
 
 <section class="about">
-  <p>I am a computer scientist working on <strong>network security and AI-based attack detection</strong>. I am a
-  Researcher and Lead Teaching Assistant at the <strong>University of Kinshasa</strong>, where I have taught networks, cryptography and
-  cybersecurity for over a decade, and a co-founder of <strong>CICRA</strong>, the Congolese Institute for Cybersecurity
-  Research and Advisory.</p>
-  <p>My current research asks when machine learning can be trusted to defend networks. With Pierre Kasengedia
-  Motumbe, I audited <strong>SHAP and LIME explanations for network intrusion detection</strong> for stability,
-  faithfulness and manipulability, and showed that they can be unstable and can be steered by a dishonest model or
-  by an attacker's own traffic. My graduate research at Beijing Jiaotong University was on privacy-preserving
-  authentication for vehicular fog (IoT/edge) networks, and in industry I have worked on large, regulated payment
-  systems: the M-Pesa platforms at Vodacom (Oct 2020 – Mar 2026) and, since April 2026, digital banking at Equity BCDC Bank.</p>
-  <p class="callout">I am looking for a <strong>PhD position</strong> in cybersecurity, IoT/network security and
-  trustworthy AI. If you have an open position, I would be glad to hear from you at
-  <a href="mailto:{{ a.email }}">{{ a.email }}</a>.</p>
+  <p>I am a computer scientist working on <strong>trustworthy AI and security for networks and critical
+  infrastructure</strong>. I am a Researcher and Lead Teaching Assistant at the <strong>University of Kinshasa</strong>,
+  where I have taught networks, cryptography and cybersecurity for over a decade, and a co-founder of
+  <strong>CICRA</strong>, the Congolese Institute for Cybersecurity Research and Advisory.</p>
+  <p>My research asks whether the defences we build on machine learning and cryptography still hold when an
+  adversary, or a constrained environment, pushes back. I currently have three papers under review:</p>
+  <ul class="about-list">
+    <li><strong>Explainable intrusion detection.</strong> A reliability audit showing that SHAP and LIME explanations
+    for network intrusion detectors can be unstable and can be steered by a dishonest model or by an attacker's own
+    traffic (<em>Computers &amp; Security</em>, arXiv:2612.24426).</li>
+    <li><strong>Industrial control systems.</strong> A cross-testbed benchmark (HAI, SWaT, WADI) showing that an
+    anomaly detector that resists training-data poisoning on one plant can be vulnerable on another
+    (<em>Computers &amp; Security</em>).</li>
+    <li><strong>Post-quantum blockchains.</strong> A benchmark of 16 classical and post-quantum signature schemes
+    showing what the migration would cost blockchain full nodes on slow, metered connections in the DR Congo.</li>
+  </ul>
+  <p>All three come with open, reproducible code. Earlier, my M.Eng. research at Beijing Jiaotong University was on
+  privacy-preserving authentication for vehicular fog (IoT/edge) networks. In industry I have worked on large,
+  regulated payment systems: the M-Pesa platforms at Vodacom (Oct 2020 – Mar 2026) and, since April 2026,
+  digital banking at Equity BCDC Bank.</p>
+  <p class="callout">I am looking for a <strong>PhD position</strong> in cybersecurity, trustworthy and adversarial
+  machine learning, or the security of networks and critical infrastructure. If you have an open position, I would
+  be glad to hear from you at <a href="mailto:{{ a.email }}">{{ a.email }}</a>.</p>
 </section>
 
 <h2>Selected publications</h2>
@@ -62,11 +73,11 @@ description: >-
 
 <h2>Research interests</h2>
 <ul class="tags">
-  <li>AI-driven IoT and network security</li>
-  <li>Network traffic analysis and intrusion detection</li>
+  <li>Adversarial and trustworthy machine learning for security</li>
+  <li>Network intrusion and anomaly detection</li>
   <li>Security of industrial control systems (ICS/OT)</li>
   <li>Explainable and neuro-symbolic AI for security</li>
+  <li>Post-quantum cryptography and blockchain security</li>
   <li>Security of 5G/6G, NFV and cloud-native networks</li>
-  <li>Applied cryptography and authentication for edge/fog systems</li>
-  <li>Post-quantum cryptography for blockchains</li>
+  <li>IoT/edge security and authentication</li>
 </ul>

@@ -133,6 +133,8 @@ li::marker { color: var(--muted); }
 .links .primary:hover { color: #fff; filter: brightness(1.08); }
 
 .about { margin-top: 40px; font-size: 18px; max-width: 760px; }
+.about-list { margin: 0 0 1em; padding-left: 1.2em; }
+.about-list li { margin: 0 0 .55em; }
 .callout {
   margin: 22px 0 0; padding: 14px 18px; border-radius: var(--radius);
   background: var(--accent-soft); border-left: 3px solid var(--accent); font-size: 16.5px;

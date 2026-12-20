@@ -1,8 +1,9 @@
 title: Clement Amisi Fataki
 description: >-
-  Clement Amisi Fataki, researcher in trustworthy AI for network security:
-  explainable intrusion detection and attack detection in 5G/6G and cloud-native
-  networks. University of Kinshasa and CICRA, DR Congo. PhD applicant.
+  Clement Amisi Fataki, researcher in trustworthy AI and security for networks and
+  critical infrastructure: reliable explanations for intrusion detection, data poisoning
+  of industrial control system detectors and post-quantum blockchain security.
+  University of Kinshasa and CICRA, DR Congo. PhD applicant.
 url: "https://clementclark.github.io"
 baseurl: ""
 lang: en
@@ -22,7 +23,7 @@ defaults:
 author:
   name: Clement Amisi Fataki
   role: "Researcher & Lead Teaching Assistant · PhD applicant"
-  headline: "Trustworthy AI for network security"
+  headline: "Trustworthy AI and security for networks and critical infrastructure"
   photo: /assets/img/photo.jpg
   location: "Kinshasa, DR Congo"
   email: "clement.amisi@unikin.ac.cd"
